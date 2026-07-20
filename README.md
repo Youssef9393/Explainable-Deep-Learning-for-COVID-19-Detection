@@ -9,7 +9,7 @@
 [![LIME](https://img.shields.io/badge/LIME-00C853?style=for-the-badge)](https://github.com/marcotcr/lime)
 [![SHAP](https://img.shields.io/badge/SHAP-FF4081?style=for-the-badge)](https://shap.readthedocs.io/)
 deep learning framework for automatic **Chest X-ray classification** into **COVID-19**, **Pneumonia**, and **Normal** categories using a custom Convolutional Neural Network (CNN). The project integrates **image preprocessing**, **data augmentation**, and **Explainable AI (XAI)** techniques including **LIME** and **SHAP** to improve model transparency and interpretability.
-## 📌 Overview
+## Overview
 Chest X-ray analysis plays an essential role in diagnosing respiratory diseases such as pneumonia and COVID-19. Manual interpretation can be time-consuming and depends heavily on radiologist expertise.
 This project proposes an end-to-end deep learning pipeline that:
 
@@ -19,7 +19,7 @@ This project proposes an end-to-end deep learning pipeline that:
 - Evaluates performance using standard classification metrics.
 - Explains model predictions using LIME and SHAP.
 
-# ✨ Features
+# Features
 
 - Chest X-ray image preprocessing
 - CLAHE contrast enhancement
@@ -35,7 +35,7 @@ This project proposes an end-to-end deep learning pipeline that:
 - Explainable AI using LIME
 - Explainable AI using SHAP
 
-# 🏗 Project Pipeline
+#  Project Pipeline
 
 ```
 Chest X-ray Images
@@ -66,7 +66,7 @@ Explainable AI
         └────────► SHAP
 ```
 
-# 📂 Project Structure
+#  Project Structure
 
 ```
 Pneumonia-Xray-Classification/
@@ -93,7 +93,7 @@ Pneumonia-Xray-Classification/
 ├── README.md
 └── LICENSE
 ```
-# 📊 Dataset
+# Dataset
 
 Dataset:
 
@@ -168,7 +168,7 @@ The proposed CNN contains:
 
 ---
 
-# ⚙ Training Configuration
+#  Training Configuration
 
 | Parameter | Value |
 |-----------|-------|
@@ -201,7 +201,7 @@ Overall Accuracy
 
 ---
 
-# 📉 Evaluation Metrics
+# Evaluation Metrics
 
 The model is evaluated using:
 
@@ -214,7 +214,7 @@ The model is evaluated using:
 
 ---
 
-# 🔍 Explainable AI
+#  Explainable AI
 
 To improve interpretability, two XAI techniques are integrated.
 
@@ -312,7 +312,7 @@ python shap_explain.py
 
 ---
 
-# 📌 Results
+#  Results
 
 The proposed CNN successfully distinguishes between:
 
@@ -322,24 +322,7 @@ The proposed CNN successfully distinguishes between:
 
 while maintaining excellent performance and providing transparent AI explanations through LIME and SHAP.
 
----
-
-# 🔮 Future Work
-
-- Transfer Learning (ResNet, EfficientNet, DenseNet)
-- Vision Transformers (ViT)
-- Attention Mechanisms
-- Grad-CAM Integration
-- Clinical Report Generation
-- Deployment with Streamlit
-- Real-time Inference API
-- Medical Image Segmentation
-
----
-
-# 📚 Citation
-
-If you use this project in your research, please cite it as:
+# Citation
 
 ```bibtex
 @software{eljaouhary2026xai,
@@ -351,7 +334,5 @@ If you use this project in your research, please cite it as:
   note         = {Computer Vision, Deep Learning and Explainable AI using PyTorch}
 }
 ```
-
-Or cite it in APA style:
 
 > ELJAOUHARY, Y. (2026). *Explainable Artificial Intelligence for Medical Image Classification*.
